@@ -22,7 +22,7 @@ When an autonomous agent runs for 20 minutes and fails, you don't want to grep t
 
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-repl.git
+pip install git+https://github.com/hussain-alsaibai/tiny-repl.git
 ```
 
 Or just copy the file — it's one Python file, no dependencies:
